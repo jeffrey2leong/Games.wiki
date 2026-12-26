@@ -6,7 +6,7 @@
 
 The first book of Eclipse Saga. An island, a black sun, four shrines and three heroes. Free, in the browser, nothing to install.
 
-**v1.2.1 · playable** · **[PLAY](https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/)** · [Repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One) · [Story](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/blob/main/STORY.md) · [Changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/blob/main/CHANGELOG.md) · [Releases](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/releases)
+**v1.2.2 · playable** · **[PLAY](https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/)** · [Repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One) · [Story](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/blob/main/STORY.md) · [Changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/blob/main/CHANGELOG.md) · [Releases](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/releases)
 
 <p align="center"><img src="https://raw.githubusercontent.com/jeffrey2leong/Eclipse-Saga-Book-One/main/docs/eclipse-saga.gif" alt="Walking through Tidewatch, talking to the Elder, then a 3D battle in the Iron Peaks" width="720"><br><sub>Walking through Tidewatch, a word with the Elder, then a 3D battle in the Iron Peaks. Turn the sound on when you play.</sub></p>
 

@@ -6,7 +6,7 @@
 
 The third and last book of Eclipse Saga. Five lands above the clouds, an airship, and seven heroes. Free, in the browser, nothing to install.
 
-**v1.0.1 · playable** · **[PLAY](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/)** · [Repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three) · [Story](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/blob/main/STORY.md) · [Changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/blob/main/CHANGELOG.md) · [Releases](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/releases)
+**v1.0.2 · playable** · **[PLAY](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/)** · [Repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three) · [Story](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/blob/main/STORY.md) · [Changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/blob/main/CHANGELOG.md) · [Releases](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/releases)
 
 <p align="center"><img src="https://raw.githubusercontent.com/jeffrey2leong/Eclipse-Saga-Book-Three/main/docs/eclipse-saga-book-three.gif" alt="The title screen, walking through Kitesend, talking to Oriel, a 3D battle on the Long Bridges with the dragon, the map of the Windward Isles, then the airship" width="720"><br><sub>Kitesend, a talk with Oriel, a battle on the Long Bridges, the Windward Isles and the airship. Turn the sound on when you play.</sub></p>
 

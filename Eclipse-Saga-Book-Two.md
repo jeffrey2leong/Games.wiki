@@ -6,7 +6,7 @@
 
 The second book of Eclipse Saga. Four lands under four dark suns, and five heroes. Free, in the browser, nothing to install.
 
-**v1.2.1 · playable** · **[PLAY](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/)** · [Repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two) · [Story](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/blob/main/STORY.md) · [Changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/blob/main/CHANGELOG.md) · [Releases](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/releases)
+**v1.2.2 · playable** · **[PLAY](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/)** · [Repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two) · [Story](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/blob/main/STORY.md) · [Changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/blob/main/CHANGELOG.md) · [Releases](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/releases)
 
 <p align="center"><img src="https://raw.githubusercontent.com/jeffrey2leong/Eclipse-Saga-Book-Two/main/docs/eclipse-saga-book-two.gif" alt="Walking through Dunehaven, talking to Odel, then a 3D battle in the Glass Dunes with the dragon" width="720"><br><sub>Dunehaven, a talk with Odel, then a battle in the Glass Dunes. Turn the sound on when you play.</sub></p>
 

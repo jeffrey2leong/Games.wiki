@@ -10,9 +10,9 @@ A turn-based fantasy RPG, played entirely with the mouse, and told in three book
 <b>Games</b>                                       the root · <a href="https://github.com/jeffrey2leong/Games/wiki">wiki home</a> · <a href="https://github.com/jeffrey2leong/Games">main page</a> · <a href="https://jeffrey2leong.github.io/Games/"><b>PLAY</b>: the front page</a>
 ├── <b>RPG</b>
 │   └── <b>Eclipse Saga</b>                        <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga">the series</a> (you are here) · a turn-based fantasy RPG, told in three books
-│       ├── <b>Book One: The Black Sun</b>         v1.2.1     <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga-Book-One">its pages</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-One">repository</a>
-│       ├── <b>Book Two: The Four Dark Suns</b>    v1.2.1     <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga-Book-Two">its pages</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two">repository</a>
-│       └── <b>Book Three: The Sixth Element</b>   v1.0.1     <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga-Book-Three">its pages</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three">repository</a>
+│       ├── <b>Book One: The Black Sun</b>         v1.2.2     <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga-Book-One">its pages</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-One">repository</a>
+│       ├── <b>Book Two: The Four Dark Suns</b>    v1.2.2     <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga-Book-Two">its pages</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two">repository</a>
+│       └── <b>Book Three: The Sixth Element</b>   v1.0.2     <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga-Book-Three">its pages</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three">repository</a>
 └── <b>About</b>                                   <a href="https://github.com/jeffrey2leong/Games/wiki/How-It-Is-Made">How It Is Made</a> · <a href="https://github.com/jeffrey2leong/Games/wiki/Roadmap">Roadmap</a> · <a href="https://github.com/jeffrey2leong/Games/wiki/About-the-Author">About the Author</a>
 </pre>
 
@@ -26,7 +26,7 @@ Each book is a game of its own, with its own play link, repository and pages on 
       <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga-Book-One"><img src="https://raw.githubusercontent.com/jeffrey2leong/Games/main/docs/b1-battle.gif" alt="Book One: a battle with 3D heroes and monsters" width="100%"></a>
       <br><sub>A battle in Book One. Nothing is timed, and every move is named on screen.</sub>
       <h3>Book One: The Black Sun</h3>
-      <b>v1.2.1 · playable</b>
+      <b>v1.2.2 · playable</b>
       <ul>
         <li>An island, a black sun, four shrines and three heroes</li>
         <li>A story in four chapters, told like film with spoken voices</li>
@@ -44,7 +44,7 @@ Each book is a game of its own, with its own play link, repository and pages on 
       <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga-Book-Two"><img src="https://raw.githubusercontent.com/jeffrey2leong/Games/main/docs/b2-eclipse-saga.gif" alt="Book Two: walking through Dunehaven, talking to Odel, then a 3D battle in the Glass Dunes with the dragon" width="100%"></a>
       <br><sub>Book Two: Dunehaven, a talk with Odel, then a battle in the Glass Dunes.</sub>
       <h3>Book Two: The Four Dark Suns</h3>
-      <b>v1.2.1 · playable</b>
+      <b>v1.2.2 · playable</b>
       <ul>
         <li>Four lands across the sea, under four dark suns</li>
         <li>Each land has a town, two roads, a dungeon and a Shadow Lord</li>
@@ -62,7 +62,7 @@ Each book is a game of its own, with its own play link, repository and pages on 
       <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga-Book-Three"><img src="https://raw.githubusercontent.com/jeffrey2leong/Games/main/docs/b3-eclipse-saga.gif" alt="Book Three: the title screen, walking through Kitesend, talking to Oriel, a 3D battle on the Long Bridges with the dragon, the map of the Windward Isles, then the airship" width="100%"></a>
       <br><sub>Book Three: Kitesend, a talk with Oriel, a battle on the Long Bridges, the Windward Isles and the airship.</sub>
       <h3>Book Three: The Sixth Element</h3>
-      <b>v1.0.1 · playable</b>
+      <b>v1.0.2 · playable</b>
       <ul>
         <li>Five lands above the clouds, reached by airship</li>
         <li>Each land has a town or a camp, two roads, a dungeon and a Steward to mend</li>
